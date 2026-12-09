@@ -1988,5 +1988,11 @@
   ],
   "Apple Swift version 6.5-dev (LLVM 9e684932cf5fb40, Swift 1771fb2de72dd1b)": [
     "swift-DEVELOPMENT-SNAPSHOT-2026-12-01-a"
+  ],
+  "Swift version 6.5-dev (LLVM 32e589626ac5217, Swift c84531761513ba4)": [
+    "swift-DEVELOPMENT-SNAPSHOT-2026-12-07-a"
+  ],
+  "Apple Swift version 6.5-dev (LLVM 32e589626ac5217, Swift c84531761513ba4)": [
+    "swift-DEVELOPMENT-SNAPSHOT-2026-12-07-a"
   ]
 }
