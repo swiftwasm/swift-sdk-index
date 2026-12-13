@@ -1,0 +1,21 @@
+{
+    "$schema": "../build.schema.json",
+    "metadata": {
+        "versions": {
+            "swift": "swift-DEVELOPMENT-SNAPSHOT-2026-12-10-a",
+            "swiftwasm-build": "6ef48b30e8ad998d22364b35044ffca6a569bbd8"
+        }
+    },
+    "swift-sdks": {
+        "wasm32-unknown-wasip1-threads": {
+            "id": "DEVELOPMENT-SNAPSHOT-2026-12-10-a-wasm32-unknown-wasip1-threads",
+            "url": "https://github.com/swiftwasm/swift/releases/download/swift-wasm-DEVELOPMENT-SNAPSHOT-2026-12-10-a/swift-wasm-DEVELOPMENT-SNAPSHOT-2026-12-10-a-wasm32-unknown-wasip1-threads.artifactbundle.zip",
+            "checksum": "00072a8d9bd001d842f3a60710f20e4ce6b105a2dfe73c62d759a0ca0157fa21"
+        },
+        "wasm32-unknown-wasip1": {
+            "id": "DEVELOPMENT-SNAPSHOT-2026-12-10-a-wasm32-unknown-wasip1",
+            "url": "https://github.com/swiftwasm/swift/releases/download/swift-wasm-DEVELOPMENT-SNAPSHOT-2026-12-10-a/swift-wasm-DEVELOPMENT-SNAPSHOT-2026-12-10-a-wasm32-unknown-wasip1.artifactbundle.zip",
+            "checksum": "f8be95abb45264c0f51de6afd6ee9461d43923a9edcb7def8bfc2bcdd64a54de"
+        }
+    }
+}
